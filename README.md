@@ -277,9 +277,6 @@ Open `customer_shopping.pbix` in Microsoft Power BI Desktop
 
 *Based on a public GitHub project, modified by Raj Singh.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
-
 ---
 
 *⭐ If you found this project helpful, please consider giving it a star!*
